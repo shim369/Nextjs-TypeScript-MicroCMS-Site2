@@ -1,5 +1,7 @@
 # NEXT TECH
 
+**English** | [日本語](README.ja.md)
+
 Corporate site built with Next.js 16 (App Router, Cache Components) + React 19 + TypeScript + microCMS.
 
 ## Setup
