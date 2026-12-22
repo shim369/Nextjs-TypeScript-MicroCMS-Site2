@@ -4,6 +4,12 @@
 
 Corporate site built with Next.js 16 (App Router, Cache Components) + React 19 + TypeScript + microCMS.
 
+![Top page](docs/screenshots/top.jpg)
+
+| About | Service | Blog |
+| --- | --- | --- |
+| ![About](docs/screenshots/about.jpg) | ![Service](docs/screenshots/service.jpg) | ![Blog](docs/screenshots/blog.jpg) |
+
 ## Setup
 
 ```bash
